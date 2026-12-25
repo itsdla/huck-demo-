@@ -1,0 +1,236 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>huck-demo ッ</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #10131c;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  padding: 30px 18px;
+}
+
+main {
+  max-width: 900px;
+  margin: auto;
+}
+
+/* DLH BANNER */
+.banner {
+  text-align: center;
+  margin: 15px 0 45px;
+}
+
+.banner pre {
+  display: inline-block;
+  color: #a78bfa;
+  font-size: clamp(9px, 2vw, 17px);
+  font-weight: bold;
+  line-height: 1.3;
+  text-align: left;
+}
+
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.demo {
+  color: #a78bfa;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+h1 {
+  font-size: 34px;
+  margin-top: 55px;
+}
+
+.sub {
+  color: #9299aa;
+}
+
+/* STATISTICS */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-top: 30px;
+}
+
+.card {
+  background: #1b2030;
+  border: 1px solid #30384c;
+  border-radius: 17px;
+  padding: 25px;
+}
+
+.card span {
+  color: #9ba4b9;
+  font-size: 13px;
+}
+
+.card strong {
+  display: block;
+  font-size: 34px;
+  margin-top: 12px;
+}
+
+.purple {
+  color: #a78bfa;
+}
+
+.green {
+  color: #4ade80;
+}
+
+/* SECTIONS */
+.section {
+  margin-top: 35px;
+}
+
+.progress {
+  height: 10px;
+  background: #30384c;
+  border-radius: 10px;
+  margin-top: 15px;
+}
+
+.progress div {
+  height: 100%;
+  width: 100%;
+  background: #a78bfa;
+  border-radius: 10px;
+}
+
+.achievements {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.achievements span {
+  background: #29233e;
+  padding: 12px 16px;
+  border-radius: 12px;
+}
+
+footer {
+  text-align: center;
+  color: #687187;
+  margin-top: 50px;
+  font-size: 12px;
+}
+
+@media(max-width:500px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  h1 {
+    font-size: 27px;
+  }
+}
+</style>
+</head>
+
+<body>
+<main>
+
+<!-- DLH STAR BANNER ッ-->
+<div class="banner">
+<pre>
+***********************************
+*                                 *
+*      DDDD   L      H   H        *
+*      D   D  L      H   H        *
+*      D   D  L      HHHHH        *
+*      D   D  L      H   H        *
+*      DDDD   LLLLL  H   H        *
+*                                 *
+***********************************
+</pre>
+</div>
+
+<header>
+  <div class="logo">⚡ huck-demo ッ</div>
+  <div class="demo">DEMO VERSION</div>
+</header>
+
+<h1>Your learning progress</h1>
+<p class="sub">Your personal English learning dashboard.</p>
+
+<div class="grid">
+
+  <div class="card">
+    <span>Total XP</span>
+    <strong class="purple">31,337</strong>
+  </div>
+
+  <div class="card">
+    <span>Daily streak</span>
+    <strong class="green">1,337 🔥</strong>
+  </div>
+
+  <div class="card">
+    <span>Words learned</span>
+    <strong>1,337</strong>
+  </div>
+
+  <div class="card">
+    <span>Skills completed</span>
+    <strong class="green">100%</strong>
+  </div>
+
+</div>
+
+<div class="section">
+  <h2>Skills</h2>
+
+  <div class="card">
+    <span>English proficiency</span>
+    <strong class="purple">100%</strong>
+
+    <div class="progress">
+      <div></div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <h2>Achievements 🏆</h2>
+
+  <div class="achievements">
+    <span>🏆 Master</span>
+    <span>🔥 Legendary streak</span>
+    <span>📚 Bookworm</span>
+    <span>💎 Perfectionist</span>
+    <span>⭐ All quests</span>
+    <span>👑 Champion</span>
+  </div>
+</div>
+
+<footer>
+  huck-demo ッ · Independent demonstration project
+</footer>
+
+</main>
+</body>
+</html>
